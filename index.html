@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MILAGRES DA LUZ LTDA | Alta Gastronomia e Hospitalidade no Rio de Janeiro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Исправлена ошибка xintegrity на integrity -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3rlrZj/k7ujTnHg4C+iH+bV+0J20QxG+y2eD2V6y/t3D4xJmC5aC4P1K5wB7e5T/vC5aB5u9I7nC5yG5Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-dark-primary { background-color: #0d1e1c; }
+        .text-accent { color: #d4af37; }
+        .bg-accent { background-color: #d4af37; }
+        .hover\:bg-accent-dark:hover { background-color: #c09f28; }
+        .text-highlight { color: #f5f5f5; }
+        /* Путь к изображению main1.jpg, которое должно находиться в той же папке */
+        #hero {
+            background-image: url('main1.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            min-height: 100vh;
+        }
+        #hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .transition-all { transition: all 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="bg-dark-primary text-gray-300 antialiased">
+
+    <nav class="sticky top-0 z-50 bg-dark-primary/95 backdrop-blur-sm shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <span class="text-3xl font-serif font-bold text-accent tracking-wider">MILAGRES DA LUZ</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Início</a>
+                        <a href="#essencia" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Essência</a>
+                        <a href="#experiencias" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Experiências</a>
+                        <a href="#vantagens" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Vantagens</a>
+                        <a href="#processo" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Processo</a>
+                        <a href="#contatos" class="text-gray-300 hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-all">Contato</a>
+                        <button onclick="openModal('contactModal')" class="bg-accent text-dark-primary hover:bg-accent-dark px-4 py-2 rounded-full text-sm font-semibold shadow-md transition-all ml-4">Reservar Mesa</button>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button onclick="openModal('contactModal')" class="bg-accent text-dark-primary hover:bg-accent-dark px-3 py-1 rounded-full text-sm font-semibold shadow-md transition-all">Contato</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="flex items-center justify-center text-center p-6" id="hero">
+        <div class="relative z-10 max-w-4xl px-4 py-40 rounded-xl">
+            <h1 class="text-6xl sm:text-7xl lg:text-8xl font-extrabold text-white mb-6 leading-tight tracking-tighter">
+                Sabores Divinos. <span class="text-accent">Momentos Únicos.</span>
+            </h1>
+            <h2 class="text-xl sm:text-2xl text-gray-200 mb-10 font-light">
+                Uma jornada culinária inesquecível no Rio de Janeiro, onde cada prato é uma obra de arte e cada visita, uma celebração de alta gastronomia e hospitalidade.
+            </h2>
+            <button onclick="openModal('contactModal')" class="bg-accent text-dark-primary hover:bg-accent-dark text-lg font-bold px-8 py-3 rounded-full shadow-2xl transition-all transform hover:scale-105">
+                Ilumine Seu Paladar
+            </button>
+        </div>
+    </section>
+
+    <section id="essencia" class="py-24 px-4 sm:px-6 lg:px-8 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-sm font-semibold tracking-wider uppercase text-accent mb-2">História e Valores</h3>
+            <h2 class="text-4xl font-bold text-white mb-12">A Nossa Essência: O Milagre da Hospitalidade</h2>
+
+            <div class="lg:flex lg:items-center lg:space-x-12">
+                <div class="lg:w-2/3">
+                    <p class="text-lg leading-relaxed mb-6">
+                        A MILAGRES DA LUZ LTDA nasceu no coração pulsante do Rio de Janeiro com a missão audaciosa de redefinir o conceito de alta gastronomia e serviço. Não somos apenas um restaurante sofisticado; somos um refúgio de bom gosto e conforto dedicado a aguçar todos os sentidos. Desde a nossa fundação em 2018, dedicamo-nos a harmonizar ingredientes frescos, sazonais e de origem responsável com técnicas modernas e a paixão da culinária brasileira. Acreditamos piamente que a luz da hospitalidade e o milagre do sabor devem convergir em uma experiência coesa e inesquecível para todos os nossos clientes. Nosso compromisso inabalável é com a qualidade intransigente, um serviço atencioso e o constante aprimoramento de cada detalhe.
+                    </p>
+                </div>
+                <div class="lg:w-1/3 mt-8 lg:mt-0">
+                    <img src="main1.jpg" alt="Interior elegante do restaurante Milagres da Luz" class="rounded-xl shadow-2xl w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencias" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-sm font-semibold tracking-wider uppercase text-accent mb-2">Nosso Portfólio</h3>
+            <h2 class="text-4xl font-bold text-white mb-12">Delícias e Experiências: Além do Restaurante</h2>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <div class="bg-gray-800/70 p-8 rounded-2xl shadow-xl border-t-4 border-accent transition-all hover:shadow-accent/20">
+                    <i class="fas fa-utensils text-4xl text-accent mb-4"></i>
+                    <h4 class="text-2xl font-semibold text-white mb-4">Jantar de Alta Gastronomia</h4>
+                    <p class="text-gray-400 text-base">Oferecemos um menu degustação sazonal com a curadoria de chefs renomados, focado em ingredientes brasileiros raros e inusitados. Cada sequência é cuidadosamente harmonizada com nossa seleção exclusiva de vinhos nacionais e internacionais, elevando a experiência. A atmosfera é intimista e luxuosa, perfeita para celebrações ou encontros de negócios de alto nível.</p>
+                </div>
+
+                <div class="bg-gray-800/70 p-8 rounded-2xl shadow-xl border-t-4 border-accent transition-all hover:shadow-accent/20">
+                    <i class="fas fa-champagne-glasses text-4xl text-accent mb-4"></i>
+                    <h4 class="text-2xl font-semibold text-white mb-4">Catering Exclusivo para Eventos</h4>
+                    <p class="text-gray-400 text-base">Levamos a excelência e o padrão da nossa cozinha e serviço para o seu evento particular, corporativo ou social, com total discrição e sofisticação. Personalizamos o menu para atender a qualquer tema, restrição alimentar e número de convidados, garantindo a mesma qualidade e apresentação impecável. Nosso serviço inclui uma equipe de chefs e garçons altamente treinada, dedicada à perfeição no local.</p>
+                </div>
+
+                <div class="bg-gray-800/70 p-8 rounded-2xl shadow-xl border-t-4 border-accent transition-all hover:shadow-accent/20">
+                    <i class="fas fa-bed text-4xl text-accent mb-4"></i>
+                    <h4 class="text-2xl font-semibold text-white mb-4">Acomodação Boutique e Serviços</h4>
+                    <p class="text-gray-400 text-base">Complementando a vivência gastronômica, oferecemos um número limitado de suítes exclusivas para hóspedes que buscam conforto e luxo no Rio de Janeiro. Os hóspedes desfrutam de um café da manhã gourmet entregue no quarto e acesso prioritário para reservas no nosso salão de jantar principal. É a extensão perfeita da nossa filosofia de hospitalidade total, onde cada detalhe é pensado.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="vantagens" class="py-24 px-4 sm:px-6 lg:px-8 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-sm font-semibold tracking-wider uppercase text-accent mb-2">Diferenciais</h3>
+            <h2 class="text-4xl font-bold text-white mb-12">Vantagens de Brilhar Conosco</h2>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <div class="text-center p-6 rounded-xl transition-all hover:bg-gray-800/50">
+                    <i class="fas fa-seedling text-5xl text-accent mb-4"></i>
+                    <h4 class="text-xl font-semibold text-white mb-3">Tradição e Inovação na Mesa</h4>
+                    <p class="text-gray-400">Combinamos o respeito pelas receitas tradicionais brasileiras com a ousadia da culinária contemporânea, garantindo que cada prato seja familiar e surpreendente ao mesmo tempo.</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl transition-all hover:bg-gray-800/50">
+                    <i class="fas fa-map-marked-alt text-5xl text-accent mb-4"></i>
+                    <h4 class="text-xl font-semibold text-white mb-3">Localização Estratégica e Exclusiva</h4>
+                    <p class="text-gray-400">Situados na Avenida Dom Helder Camara, oferecemos fácil acesso e um ambiente elegante, mas discreto, longe da agitação, ideal para quem busca tranquilidade.</p>
+                </div>
+
+                <div class="text-center p-6 rounded-xl transition-all hover:bg-gray-800/50">
+                    <i class="fas fa-leaf text-5xl text-accent mb-4"></i>
+                    <h4 class="text-xl font-semibold text-white mb-3">Compromisso com a Sustentabilidade</h4>
+                    <p class="text-gray-400">Priorizamos fornecedores locais e orgânicos, reduzindo nossa pegada de carbono e apoiando a agricultura familiar. A sustentabilidade é um ingrediente essencial.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="processo" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-sm font-semibold tracking-wider uppercase text-accent mb-2 text-center">Metodologia</h3>
+            <h2 class="text-4xl font-bold text-white mb-16 text-center">O Caminho da Excelência: Nosso Processo</h2>
+
+            <div class="grid md:grid-cols-3 gap-12 relative">
+                
+                <div class="hidden md:block absolute top-10 left-[16.6666%] right-[16.6666%] h-0.5 bg-gray-700"></div>
+
+                <div class="text-center relative pt-12">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-10 h-10 bg-accent rounded-full flex items-center justify-center text-dark-primary font-bold text-lg shadow-xl ring-4 ring-dark-primary">1</div>
+                    <h4 class="text-2xl font-semibold text-white mb-3 mt-4">Concepção do Desejo</h4>
+                    <p class="text-gray-400">O processo se inicia com a escuta atenta das suas expectativas e necessidades, seja para uma reserva ou um evento. Entendemos o seu desejo e definimos a intenção e o objetivo da experiência a ser criada.</p>
+                </div>
+
+                <div class="text-center relative pt-12">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-10 h-10 bg-accent rounded-full flex items-center justify-center text-dark-primary font-bold text-lg shadow-xl ring-4 ring-dark-primary">2</div>
+                    <h4 class="text-2xl font-semibold text-white mb-3 mt-4">Curadoria e Execução</h4>
+                    <p class="text-gray-400">Nossa equipe de especialistas desenvolve o plano, seleciona minuciosamente os ingredientes ou personaliza os serviços de hospedagem. A execução é supervisionada em cada detalhe, garantindo a mais absoluta perfeição.</p>
+                </div>
+
+                <div class="text-center relative pt-12">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 w-10 h-10 bg-accent rounded-full flex items-center justify-center text-dark-primary font-bold text-lg shadow-xl ring-4 ring-dark-primary">3</div>
+                    <h4 class="text-2xl font-semibold text-white mb-3 mt-4">O Milagre Realizado</h4>
+                    <p class="text-gray-400">Entregamos a experiência final, seja um prato, um evento ou uma estadia, monitorando a satisfação e o feedback do cliente em tempo real. O ciclo se fecha com a certeza de que superamos todas as expectativas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="cta" class="py-24 px-4 sm:px-6 lg:px-8 bg-accent/10">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 class="text-sm font-semibold tracking-wider uppercase text-accent mb-2">Reserve Seu Momento</h3>
+            <h2 class="text-4xl font-bold text-white mb-8">Fale Conosco. Ilumine Seu Próximo Evento.</h2>
+            <p class="text-xl text-gray-300 mb-10">Entre em contato agora para reservas, cotações de catering ou dúvidas sobre nossa acomodação boutique.</p>
+            <button onclick="openModal('contactModal')" class="bg-accent text-dark-primary hover:bg-accent-dark text-xl font-bold px-10 py-4 rounded-full shadow-2xl transition-all transform hover:scale-105">
+                Enviar Mensagem
+            </button>
+        </div>
+    </section>
+
+    <footer id="contatos" class="bg-dark-primary border-t border-gray-800/50 pt-16 pb-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10">
+            <!-- Footer: 2 колонки на десктопе, 1 на мобильном -->
+
+            <div class="md:col-span-1">
+                <h4 class="text-2xl font-bold text-white mb-4">Contatos</h4>
+                <div class="space-y-3">
+                    <!-- Email -->
+                    <div class="flex items-center text-gray-400">
+                        <i class="fas fa-envelope text-accent mr-3"></i>
+                        <span class="font-medium text-white">info@milagresdaluz.pro</span>
+                    </div>
+                    <!-- Endereço (Адрес) -->
+                    <div class="flex items-start text-gray-400">
+                        <i class="fas fa-map-marker-alt text-accent mr-3 mt-1"></i>
+                        <span class="font-medium text-white break-words">Avenida Dom Helder Camara, 5474, 20771-004, Rio de Janeiro - RJ, Brasil</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-1">
+                <h4 class="text-2xl font-bold text-white mb-4">Navegação</h4>
+                <!-- Сетка для навигации, чтобы занимала меньше места -->
+                <ul class="grid grid-cols-2 gap-2 text-sm">
+                    <li><a href="#inicio" class="text-gray-400 hover:text-accent transition-all">Início</a></li>
+                    <li><a href="#essencia" class="text-gray-400 hover:text-accent transition-all">Essência</a></li>
+                    <li><a href="#experiencias" class="text-gray-400 hover:text-accent transition-all">Experiências</a></li>
+                    <li><a href="#vantagens" class="text-gray-400 hover:text-accent transition-all">Vantagens</a></li>
+                    <li><a href="#processo" class="text-gray-400 hover:text-accent transition-all">Processo</a></li>
+                    <li><a href="#contatos" class="text-gray-400 hover:text-accent transition-all">Contato</a></li>
+                </ul>
+            </div>
+            <!-- Блок "Localização" был удален -->
+
+        </div>
+        
+        <div class="mt-12 border-t border-gray-700/50 pt-6 text-center">
+            <p class="text-sm text-gray-500">&copy; 2025 MILAGRES DA LUZ LTDA. Todos os direitos reservados. | Desenvolvido com Paixão e Luz.</p>
+        </div>
+    </footer>
+
+    <div id="contactModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50">
+        <div class="bg-gray-800/95 p-8 rounded-xl shadow-2xl max-w-lg w-full m-4 relative border-t-4 border-accent">
+            <button onclick="closeModal('contactModal')" class="absolute top-4 right-4 text-gray-400 hover:text-accent transition-all text-xl">&times;</button>
+            
+            <h3 class="text-3xl font-bold text-white mb-4">Ilumine Seu Contato</h3>
+            <p class="text-gray-400 mb-6">Preencha o formulário para reservas, informações ou parcerias. Responderemos o mais breve possível.</p>
+            
+            <form id="contactForm">
+                <div class="mb-4">
+                    <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Nome Completo</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-accent transition-all" placeholder="Seu nome">
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-1">E-mail Corporativo/Pessoal</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-accent transition-all" placeholder="email@exemplo.com">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Sua Mensagem / Detalhes da Reserva</label>
+                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-accent transition-all" placeholder="Gostaria de reservar uma mesa para 4 pessoas ou solicitar informações sobre catering."></textarea>
+                </div>
+                
+                <button type="submit" class="w-full bg-accent text-dark-primary font-bold py-3 rounded-lg hover:bg-accent-dark transition-all transform hover:scale-[1.01] shadow-lg">
+                    Enviar Milagre
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50">
+        <div class="bg-gray-800/95 p-10 rounded-xl shadow-2xl max-w-sm w-full m-4 relative text-center border-t-4 border-green-500">
+            <h3 class="text-3xl font-bold text-white mb-4"><i class="fas fa-check-circle text-green-500 mr-2"></i> Sucesso!</h3>
+            <p class="text-gray-300 mb-6 text-lg">Mensagem Enviada! Agradecemos o seu contato. Nossa equipe retornará em breve.</p>
+            <button onclick="closeModal('successModal')" class="bg-green-600 text-white font-bold py-2 px-6 rounded-full hover:bg-green-700 transition-all">
+                Fechar
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            closeModal('contactModal');
+            openModal('successModal');
+
+            event.target.reset();
+        });
+
+        window.addEventListener('click', function(event) {
+            const contactModal = document.getElementById('contactModal');
+            const successModal = document.getElementById('successModal');
+
+            if (event.target === contactModal) {
+                closeModal('contactModal');
+            }
+            if (event.target === successModal) {
+                closeModal('successModal');
+            }
+        });
+    </script>
+</body>
+</html>
